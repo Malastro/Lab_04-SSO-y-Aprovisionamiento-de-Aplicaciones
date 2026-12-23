@@ -2,6 +2,13 @@
 
 # Lab 04: SAML 2.0 SSO con Microsoft Entra ID — Operación Amador Rivas
 
+## Resumen
+
+- **Problema:** Cada aplicación obligaba a gestionar otra contraseña.
+- **Solución:** Inicio de sesión único con SAML 2.0 entre Microsoft Entra ID y Microsoft Entra SAML Toolkit, con claims y certificado X.509.
+- **Resultado:** El usuario de prueba entró en la aplicación con su cuenta de Entra ID. SAML-tracer mostró la respuesta con estado `Success`.
+- **Límites:** Aplicación de demostración y un solo usuario. No incluye aprovisionamiento automático de cuentas.
+
 ## 1. Descripción del proyecto
 En **Mirador de Montepinar**, la seguridad de las identidades empieza a ponerse seria. Después de trabajar la identidad híbrida, la autenticación multifactor (MFA) y la gestión del ciclo de vida de los usuarios (JML), toca resolver otro problema crítico: que los empleados y vecinos puedan acceder a las aplicaciones corporativas mediante un sistema de inicio de sesión único, sin tener que gestionar ni introducir credenciales independientes en cada servicio.
 
